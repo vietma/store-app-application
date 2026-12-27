@@ -2,7 +2,7 @@
 replicaCount: 2
 
 image:
-  repository: 591234613960.dkr.ecr.us-east-1.amazonaws.com/store-front
+  repository: 299590374137.dkr.ecr.us-east-1.amazonaws.com/store-front
   tag: "1.0.3-106c4bb"  
   pullPolicy: IfNotPresent
 
@@ -38,7 +38,7 @@ ingress:
   alb:
     scheme: internet-facing
     targetType: ip
-    certificateArn: arn:aws:acm:us-east-1:591234613960:certificate/06ac2794-5e52-4e53-b96f-f619842230da
+    certificateArn: arn:aws:acm:us-east-1:299590374137:certificate/06ac2794-5e52-4e53-b96f-f619842230da
 
 # Argo Rollouts Strategy - BLUE-GREEN
 strategy:

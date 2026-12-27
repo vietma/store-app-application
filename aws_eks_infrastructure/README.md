@@ -231,7 +231,7 @@ Key components:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/prasad-moru/AWS_EKS_TF.git
+   git clone https://github.com/vietma/AWS_EKS_TF.git
    cd <repository-directory>
    ```
 

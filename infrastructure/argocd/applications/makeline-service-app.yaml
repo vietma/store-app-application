@@ -5,7 +5,7 @@ metadata:
   name: makeline-service
   namespace: argocd
   annotations:
-    argocd-image-updater.argoproj.io/image-list: product=591234613960.dkr.ecr.us-east-1.amazonaws.com/makeline-service
+    argocd-image-updater.argoproj.io/image-list: product=299590374137.dkr.ecr.us-east-1.amazonaws.com/makeline-service
     argocd-image-updater.argoproj.io/order.update-strategy: semver
     argocd-image-updater.argoproj.io/order.allow-tags: regexp:^[0-9]+\.[0-9]+\.[0-9]+-.+$
     argocd-image-updater.argoproj.io/order.ignore-tags: latest, dev, staging
@@ -22,7 +22,7 @@ spec:
   project: default
   
   source:
-    repoURL: https://github.com/prasad-moru/GenAiStoreApp.git
+    repoURL: https://github.com/vietma/store-app-application.git
     targetRevision: main
     path: helm-charts/makeline-service
     helm:

@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 'https://github.com/prasad-moru/GenAiStoreApp.git'
+    repoURL: 'https://github.com/vietma/store-app-application.git'
     path: helm-charts/rabbitmq
     targetRevision: HEAD
     helm:

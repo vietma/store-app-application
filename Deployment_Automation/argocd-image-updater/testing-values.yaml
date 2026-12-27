@@ -49,7 +49,7 @@ authScripts:
 serviceAccount:
   create: true
   annotations:
-    eks.amazonaws.com/role-arn: arn:aws:iam::591234613960:role/Store-App-dev-eks-argocd-image-updater-role
+    eks.amazonaws.com/role-arn: arn:aws:iam::299590374137:role/Store-App-dev-eks-argocd-image-updater-role
   name: ""
 
 extraEnv:

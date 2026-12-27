@@ -15,12 +15,12 @@ Learn hands-on implementation of AWS EKS, ArgoCD, Argo Rollouts, HashiCorp Vault
 
 ## 📋 Table of Contents
 
-- [Overview](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
-- [Architecture](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
-- [Technology Stack](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
-- [Microservices](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
-- [Quick Start](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
-- [Project Structure](https://github.com/prasad-moru/store-app-application?tab=readme-ov-file#-overview)
+- [Overview](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
+- [Architecture](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
+- [Technology Stack](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
+- [Microservices](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
+- [Quick Start](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
+- [Project Structure](https://github.com/vietma/store-app-application?tab=readme-ov-file#-overview)
 
 ---
 
@@ -127,8 +127,8 @@ Istio service mesh with Jaeger tracing and Kiali visualization.
 ### Deploy Infrastructure
 ```bash
 # Clone repository
-git clone https://github.com/prasad-moru/GenAiStoreApp.git
-cd GenAiStoreApp/aws_eks_infrastructure/Env/Dev
+git clone https://github.com/vietma/store-app-application.git
+cd store-app-application/aws_eks_infrastructure/Env/Dev
 
 # Deploy with Terraform
 terraform init && terraform apply
@@ -182,7 +182,7 @@ kubectl apply -f infrastructure/argocd/applications/
 ## 📁 Project Structure
 
 ```
-GenAiStoreApp/
+store-app-application/
 ├── application_services/          # Microservice source code
 ├── aws_eks_infrastructure/        # Terraform IaC
 │   ├── Env/Dev/Stg/Prod/
@@ -213,7 +213,7 @@ GenAiStoreApp/
 ## 👥 Author
 
 **Prasad Moru**  
-GitHub: [@prasad-moru](https://github.com/prasad-moru)  
+GitHub: [@vietma](https://github.com/vietma)  
 Email: prasadmoru@gmail.com
 
 ---

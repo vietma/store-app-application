@@ -11,7 +11,7 @@ metadata:
     # HTTPS Configuration
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
     alb.ingress.kubernetes.io/ssl-redirect: '443'
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:591234613960:certificate/e5c9aef4-e83a-4fa7-ba33-eb5c9978b8d5
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:299590374137:certificate/e5c9aef4-e83a-4fa7-ba33-eb5c9978b8d5
     
     # Backend Configuration
     alb.ingress.kubernetes.io/backend-protocol: HTTP

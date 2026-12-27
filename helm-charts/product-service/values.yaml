@@ -2,7 +2,7 @@
 replicaCount: 1
 
 image:
-  repository: 591234613960.dkr.ecr.us-east-1.amazonaws.com/product-service
+  repository: 299590374137.dkr.ecr.us-east-1.amazonaws.com/product-service
   tag: "1.0.1-83deca2"
   pullPolicy: IfNotPresent
 

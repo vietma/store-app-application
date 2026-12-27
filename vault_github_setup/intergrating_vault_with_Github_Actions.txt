@@ -8,8 +8,8 @@
 
 vault write auth/jwt/role/github-actions \
   role_type="jwt" \
-  bound_audiences="https://github.com/prasad-moru" \
-  bound_claims='{"repository":"prasad-moru/GenAiStoreApp"}' \
+  bound_audiences="https://github.com/vietma" \
+  bound_claims='{"repository":"vietma/store-app-application"}' \
   user_claim="repository" \
   policies="github-actions" \
   ttl=9h
@@ -58,10 +58,10 @@ ubuntu@ip-172-31-23-230:~$ vault login
 
 vault write auth/jwt/role/github-actions \
   role_type="jwt" \
-  bound_audiences="https://github.com/prasad-moru" \
+  bound_audiences="https://github.com/vietma" \
   user_claim="actor" \
   bound_claims_type="glob" \
-  bound_claims='{"sub":"repo:prasad-moru/GenAiStoreApp:*"}' \
+  bound_claims='{"sub":"repo:vietma/store-app-application:*"}' \
   policies="github-actions" \
   ttl="9h"
 

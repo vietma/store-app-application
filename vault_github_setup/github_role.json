@@ -1,12 +1,12 @@
 {
   "role_type": "jwt",
   "bound_audiences": [
-    "https://github.com/prasad-moru"
+    "https://github.com/vietma"
   ],
   "user_claim": "actor",
   "bound_claims_type": "glob",
   "bound_claims": {
-    "sub": "repo:prasad-moru/GenAiStoreApp:*"
+    "sub": "repo:vietma/store-app-application:*"
   },
   "policies": [
     "github-actions"

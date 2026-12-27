@@ -16,7 +16,7 @@ spec:
   project: default
   
   source:
-    repoURL: https://github.com/prasad-moru/GenAiStoreApp.git  # Update with your Git URL
+    repoURL: https://github.com/vietma/store-app-application.git  # Update with your Git URL
     targetRevision: main
     path: Deployment_Automation/testing_argo_rollouts/nginx-test-chart
     helm:

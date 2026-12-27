@@ -172,8 +172,8 @@ config:
   # -- Argo CD Image Updater registries list configuration. More information [here](https://argocd-image-updater.readthedocs.io/en/stable/configuration/registries/).
   registries:
       - name: ECR
-        api_url: https://591234613960.dkr.ecr.us-east-1.amazonaws.com
-        prefix: 591234613960.dkr.ecr.us-east-1.amazonaws.com
+        api_url: https://299590374137.dkr.ecr.us-east-1.amazonaws.com
+        prefix: 299590374137.dkr.ecr.us-east-1.amazonaws.com
         ping: yes
         insecure: no
         credentials: ext:/scripts/ecr-login.sh
@@ -250,7 +250,7 @@ serviceAccount:
   create: true
   # -- Annotations to add to the service account
   annotations:
-    eks.amazonaws.com/role-arn: arn:aws:iam::591234613960:role/Store-App-dev-eks-argocd-image-updater-role
+    eks.amazonaws.com/role-arn: arn:aws:iam::299590374137:role/Store-App-dev-eks-argocd-image-updater-role
 
   # Example for Azure Workload Identity:
     # azure.workload.identity/client-id: "xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"

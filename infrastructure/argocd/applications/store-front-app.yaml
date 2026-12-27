@@ -5,7 +5,7 @@ metadata:
   name: store-front
   namespace: argocd
   annotations:
-    argocd-image-updater.argoproj.io/image-list: storefront=591234613960.dkr.ecr.us-east-1.amazonaws.com/store-front
+    argocd-image-updater.argoproj.io/image-list: storefront=299590374137.dkr.ecr.us-east-1.amazonaws.com/store-front
     argocd-image-updater.argoproj.io/storefront.update-strategy: semver
     argocd-image-updater.argoproj.io/storefront.allow-tags: regexp:^[0-9]+\.[0-9]+\.[0-9]+-.+$
     argocd-image-updater.argoproj.io/storefront.ignore-tags: latest, dev, staging
@@ -22,7 +22,7 @@ spec:
   project: default
   
   source:
-    repoURL: https://github.com/prasad-moru/GenAiStoreApp.git
+    repoURL: https://github.com/vietma/store-app-application.git
     targetRevision: main
     path: helm-charts/store-front
     helm:
